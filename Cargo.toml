@@ -49,7 +49,7 @@ resolver = "3"
 php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "caad50e90883b96b4ac9403567726f62843d1e16" }
 # doctrine/doctrine-bundle and doctrine/data-fixtures, which upstream's
 # composer.json requires.
-doctrine-bundle = { package = "php2rust-doctrine-bundle", git = "https://github.com/php2rust/doctrine--DoctrineBundle-rs", rev = "d633af4d1001cd93e810884928f106b6f1900f91" }
+doctrine-bundle = { package = "php2rust-doctrine-bundle", git = "https://github.com/php2rust/doctrine--DoctrineBundle-rs", rev = "87f42d050e1e98b7bce7932a2bedc0b4aa7e4dfa" }
 php2rust-doctrine-data-fixtures = { git = "https://github.com/php2rust/doctrine--data-fixtures-rs", rev = "ebe0d0258da99e15bc9468fa2f93c2bc9da4f377" }
 php2rust-doctrine-orm = { git = "https://github.com/php2rust/doctrine--orm-rs", rev = "d41782ce9f6edb3b50e39eee83b822513a1ae0e6" }
 php2rust-doctrine-persistence = { git = "https://github.com/php2rust/doctrine--persistence-rs", rev = "c74589842d023b89cb5765c7e4d77d6d22b33ed3" }
