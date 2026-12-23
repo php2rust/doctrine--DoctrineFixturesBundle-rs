@@ -17,7 +17,7 @@ use std::sync::{Arc, Mutex, PoisonError};
 use doctrine_bundle::services::ServiceObject;
 use doctrine_bundle::services::classes::declare_class;
 use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_doctrine_data_fixtures::loader::FIXTURE_INTERFACE;
+use php2rust_doctrine_data_fixtures::loader::{FIXTURE_INTERFACE, SHARED_FIXTURE_INTERFACE};
 use symfony_console::application::SharedCommand;
 use symfony_dependency_injection::class_metadata::{ClassMetadata, ClassRegistry};
 use symfony_dependency_injection::{Error, ErrorKind, Result};
@@ -25,7 +25,7 @@ use symfony_doctrine_bridge::manager_registry_object::ManagerRegistryObject;
 use symfony_http_kernel::services::argument;
 
 use crate::command::{LOAD_DATA_FIXTURES_DOCTRINE_COMMAND, LoadDataFixturesDoctrineCommand};
-use crate::fixture::{ORM_FIXTURE_INTERFACE, OrmFixtureInterface};
+use crate::fixture::{FIXTURE_GROUP_INTERFACE, ORM_FIXTURE_INTERFACE, OrmFixtureInterface};
 use crate::loader::{
     FIXTURES_PROVIDER, FixturesProvider, SYMFONY_FIXTURES_LOADER, SymfonyFixturesLoader,
 };
@@ -33,6 +33,15 @@ use crate::purger::{ORM_PURGER_FACTORY, OrmPurgerFactory, PURGER_FACTORY, Purger
 
 /// `Doctrine\Common\DataFixtures\Loader`.
 const LOADER: &str = "Doctrine\\Common\\DataFixtures\\Loader";
+
+/// `Doctrine\Bundle\DoctrineBundle\Command\DoctrineCommand`.
+const DOCTRINE_COMMAND: &str = "Doctrine\\Bundle\\DoctrineBundle\\Command\\DoctrineCommand";
+
+/// `Doctrine\Common\DataFixtures\AbstractFixture`.
+const ABSTRACT_FIXTURE: &str = "Doctrine\\Common\\DataFixtures\\AbstractFixture";
+
+/// `Symfony\Component\Console\Command\Command`.
+const COMMAND: &str = "Symfony\\Component\\Console\\Command\\Command";
 
 fn type_error(message: String) -> Thrown {
     Thrown::new("TypeError", message, 0)
@@ -192,15 +201,42 @@ pub fn run_time_classes() -> ClassRegistry {
 /// Declares the classes of the bundle's services, as PHP's autoloader
 /// finds them.
 pub fn register_classes(registry: &mut ClassRegistry) {
-    for interface in [FIXTURES_PROVIDER, PURGER_FACTORY, FIXTURE_INTERFACE] {
+    for interface in [
+        FIXTURES_PROVIDER,
+        PURGER_FACTORY,
+        FIXTURE_INTERFACE,
+        FIXTURE_GROUP_INTERFACE,
+        "Doctrine\\Common\\DataFixtures\\DependentFixtureInterface",
+        "Doctrine\\Common\\DataFixtures\\OrderedFixtureInterface",
+    ] {
         registry.add_implementation(ClassMetadata::interface(interface));
     }
     registry.add_implementation(
         ClassMetadata::interface(ORM_FIXTURE_INTERFACE).with_interfaces(&[FIXTURE_INTERFACE]),
     );
     registry.add_implementation(
+        ClassMetadata::interface(SHARED_FIXTURE_INTERFACE).with_interfaces(&[FIXTURE_INTERFACE]),
+    );
+    // The parents of the bundle's services and of fixtures: a class whose ancestor is unknown cannot be reflected.
+    for parent in [
+        ClassMetadata::class(LOADER),
+        ClassMetadata::class(COMMAND),
+        ClassMetadata::class(DOCTRINE_COMMAND)
+            .with_abstract(true)
+            .with_parent(COMMAND),
+        ClassMetadata::class(ABSTRACT_FIXTURE)
+            .with_abstract(true)
+            .with_interfaces(&[SHARED_FIXTURE_INTERFACE]),
+        ClassMetadata::class("Doctrine\\Bundle\\FixturesBundle\\Fixture")
+            .with_abstract(true)
+            .with_parent(ABSTRACT_FIXTURE)
+            .with_interfaces(&[ORM_FIXTURE_INTERFACE]),
+    ] {
+        registry.add_implementation(parent);
+    }
+    registry.add_implementation(
         ClassMetadata::class(LOAD_DATA_FIXTURES_DOCTRINE_COMMAND)
-            .with_parent("Doctrine\\Bundle\\DoctrineBundle\\Command\\DoctrineCommand")
+            .with_parent(DOCTRINE_COMMAND)
             .with_constructor(new_command),
     );
     registry.add_implementation(
