@@ -1,14 +1,14 @@
 # doctrine/doctrine-fixtures-bundle at 9e013ed10d49bf7746b07204d336384a7d9b5a4d: upstream file	classes	code lines	status	rust files
-config/services.php	-	18	pending	
-src/Command/LoadDataFixturesDoctrineCommand.php	LoadDataFixturesDoctrineCommand	127	pending	
-src/DependencyInjection/CompilerPass/FixturesCompilerPass.php	FixturesCompilerPass	29	pending	
-src/DependencyInjection/CompilerPass/PurgerFactoryCompilerPass.php	PurgerFactoryCompilerPass	26	pending	
-src/DependencyInjection/DoctrineFixturesExtension.php	DoctrineFixturesExtension	19	pending	
-src/DoctrineFixturesBundle.php	DoctrineFixturesBundle	19	pending	
-src/Fixture.php	Fixture	6	pending	
-src/FixtureGroupInterface.php	FixtureGroupInterface	6	pending	
-src/Loader/FixturesProvider.php	FixturesProvider	7	pending	
-src/Loader/SymfonyFixturesLoader.php	SymfonyFixturesLoader	93	pending	
-src/ORMFixtureInterface.php	ORMFixtureInterface	6	pending	
-src/Purger/ORMPurgerFactory.php	ORMPurgerFactory	17	pending	
-src/Purger/PurgerFactory.php	PurgerFactory	13	pending	
+config/services.php	-	18	ported	src/config.rs
+src/Command/LoadDataFixturesDoctrineCommand.php	LoadDataFixturesDoctrineCommand	127	ported	src/command.rs
+src/DependencyInjection/CompilerPass/FixturesCompilerPass.php	FixturesCompilerPass	29	ported	src/dependency_injection/compiler_pass/fixtures_compiler_pass.rs
+src/DependencyInjection/CompilerPass/PurgerFactoryCompilerPass.php	PurgerFactoryCompilerPass	26	ported	src/dependency_injection/compiler_pass/purger_factory_compiler_pass.rs
+src/DependencyInjection/DoctrineFixturesExtension.php	DoctrineFixturesExtension	19	ported	src/dependency_injection/doctrine_fixtures_extension.rs
+src/DoctrineFixturesBundle.php	DoctrineFixturesBundle	19	ported	src/doctrine_fixtures_bundle.rs
+src/Fixture.php	Fixture	6	ported	src/fixture.rs
+src/FixtureGroupInterface.php	FixtureGroupInterface	6	ported	src/fixture.rs
+src/Loader/FixturesProvider.php	FixturesProvider	7	ported	src/loader.rs
+src/Loader/SymfonyFixturesLoader.php	SymfonyFixturesLoader	93	ported	src/loader.rs
+src/ORMFixtureInterface.php	ORMFixtureInterface	6	ported	src/fixture.rs
+src/Purger/ORMPurgerFactory.php	ORMPurgerFactory	17	ported	src/purger.rs
+src/Purger/PurgerFactory.php	PurgerFactory	13	ported	src/purger.rs
