@@ -2464,7 +2464,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-data-fixtures"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--data-fixtures-rs?rev=dc1e4d648a0d60633fc909e3931d252702509a3d#dc1e4d648a0d60633fc909e3931d252702509a3d"
+source = "git+https://github.com/php2rust/doctrine--data-fixtures-rs?rev=ebe0d0258da99e15bc9468fa2f93c2bc9da4f377#ebe0d0258da99e15bc9468fa2f93c2bc9da4f377"
 dependencies = [
  "php2rust-doctrine-dbal",
  "php2rust-doctrine-event-manager",
