@@ -1,0 +1,14 @@
+# doctrine/doctrine-fixtures-bundle at 9e013ed10d49bf7746b07204d336384a7d9b5a4d: upstream file	classes	code lines	status	rust files
+config/services.php	-	18	pending	
+src/Command/LoadDataFixturesDoctrineCommand.php	LoadDataFixturesDoctrineCommand	127	pending	
+src/DependencyInjection/CompilerPass/FixturesCompilerPass.php	FixturesCompilerPass	29	pending	
+src/DependencyInjection/CompilerPass/PurgerFactoryCompilerPass.php	PurgerFactoryCompilerPass	26	pending	
+src/DependencyInjection/DoctrineFixturesExtension.php	DoctrineFixturesExtension	19	pending	
+src/DoctrineFixturesBundle.php	DoctrineFixturesBundle	19	pending	
+src/Fixture.php	Fixture	6	pending	
+src/FixtureGroupInterface.php	FixtureGroupInterface	6	pending	
+src/Loader/FixturesProvider.php	FixturesProvider	7	pending	
+src/Loader/SymfonyFixturesLoader.php	SymfonyFixturesLoader	93	pending	
+src/ORMFixtureInterface.php	ORMFixtureInterface	6	pending	
+src/Purger/ORMPurgerFactory.php	ORMPurgerFactory	17	pending	
+src/Purger/PurgerFactory.php	PurgerFactory	13	pending	

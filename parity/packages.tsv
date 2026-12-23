@@ -1,0 +1,5 @@
+# The release of doctrine/doctrine-fixtures-bundle that symfony/demo f42980c installs (its
+# composer.lock).
+# Checked out at upstream/<package> by scripts/fetch-upstream.sh.
+# package	version	reference	repository
+doctrine/doctrine-fixtures-bundle	4.3.1	9e013ed10d49bf7746b07204d336384a7d9b5a4d	https://github.com/doctrine/DoctrineFixturesBundle.git

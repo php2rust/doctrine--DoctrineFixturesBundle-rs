@@ -1,0 +1,17 @@
+# doctrine/doctrine-fixtures-bundle at 9e013ed10d49bf7746b07204d336384a7d9b5a4d: upstream test	method	status	rust test
+tests/IntegrationTest.php	IntegrationTest::testExceptionIfDependentFixtureNotWired	pending	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoader	pending	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWhenFixtureHasDepdencenyThatIsNotYetLoaded	pending	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWithGroupsOptionViaInterface	pending	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWithGroupsOptionViaTag	pending	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesByShortName	pending	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesViaGroupWithDependenciesNotInGroup	pending	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesViaGroupWithFulfilledDependency	pending	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithCustomPurgerAndCustomEntityManager	pending	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithDefaultPurger	pending	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithDryRunOption	pending	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithPurgeExclusions	pending	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithPurgeMode	pending	
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateDefault	pending	
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateWithExclusions	pending	
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateWithTruncate	pending	
