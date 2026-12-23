@@ -2418,7 +2418,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-bundle"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--DoctrineBundle-rs?rev=87f42d050e1e98b7bce7932a2bedc0b4aa7e4dfa#87f42d050e1e98b7bce7932a2bedc0b4aa7e4dfa"
+source = "git+https://github.com/php2rust/doctrine--DoctrineBundle-rs?rev=2039a260a29bb2646ffaf76186d9f1bd91dcdc7c#2039a260a29bb2646ffaf76186d9f1bd91dcdc7c"
 dependencies = [
  "backtrace",
  "php2rust-doctrine-collections",
