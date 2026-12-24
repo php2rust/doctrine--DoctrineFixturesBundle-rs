@@ -5,22 +5,23 @@
 use std::sync::{Arc, Mutex};
 
 use doctrine_bundle::services::classes::declare_class;
-use php_value::vectors::decode;
-use php_value::{PhpArray, Thrown, Value};
-use php2rust_doctrine_data_fixtures::{
+use php2rs_compatibility_tools::value as php_value;
+use php2rs_compatibility_tools::value::vectors::decode;
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
+use php2rs_doctrine_data_fixtures::{
     AbstractLoader as _, DependentFixtureInterface, FixtureInterface, OrderedFixtureInterface,
 };
-use php2rust_doctrine_fixtures_bundle::command::LoadDataFixturesDoctrineCommand;
-use php2rust_doctrine_fixtures_bundle::dependency_injection::compiler_pass::{
+use php2rs_doctrine_doctrinefixturesbundle::command::LoadDataFixturesDoctrineCommand;
+use php2rs_doctrine_doctrinefixturesbundle::dependency_injection::compiler_pass::{
     FixturesCompilerPass, PurgerFactoryCompilerPass,
 };
-use php2rust_doctrine_fixtures_bundle::loader::SymfonyFixturesLoader;
-use php2rust_doctrine_fixtures_bundle::purger::{OrmPurgerFactory, PurgerFactory};
-use php2rust_doctrine_fixtures_bundle::{
+use php2rs_doctrine_doctrinefixturesbundle::loader::SymfonyFixturesLoader;
+use php2rs_doctrine_doctrinefixturesbundle::purger::{OrmPurgerFactory, PurgerFactory};
+use php2rs_doctrine_doctrinefixturesbundle::{
     FixtureGroupInterface, ORM_FIXTURE_INTERFACE, OrmFixtureInterface, services,
 };
-use php2rust_doctrine_orm::entity_manager_interface::BoxFuture;
-use php2rust_doctrine_persistence::ObjectManager;
+use php2rs_doctrine_orm::entity_manager_interface::BoxFuture;
+use php2rs_doctrine_persistence::ObjectManager;
 use rstest::{fixture, rstest};
 use serde_json::{Value as Json, json};
 use symfony_console::application::SharedCommand;

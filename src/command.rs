@@ -13,17 +13,17 @@ use std::sync::{Arc, Mutex, PoisonError};
 use std::task::Poll;
 
 use doctrine_bundle::command::{DoctrineCommand, block_on};
-use php_value::{Thrown, Value};
-use php2rust_doctrine_data_fixtures::executor::{AbstractExecutor, DryRunOrmExecutor, OrmExecutor};
-use php2rust_doctrine_data_fixtures::purger::{OrmPurgerInterface, PurgerInterface};
-use php2rust_doctrine_data_fixtures::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_doctrine_data_fixtures::executor::{AbstractExecutor, DryRunOrmExecutor, OrmExecutor};
+use php2rs_doctrine_data_fixtures::purger::{OrmPurgerInterface, PurgerInterface};
+use php2rs_doctrine_data_fixtures::{
     DependentFixtureInterface, FixtureInterface, OrderedFixtureInterface, SharedFixtureInterface,
 };
-use php2rust_doctrine_orm::entity_manager_interface::{
+use php2rs_doctrine_orm::entity_manager_interface::{
     BoxFuture, EntityManagerInterface, entity_manager_of,
 };
-use php2rust_doctrine_orm::exception::from_dbal;
-use php2rust_doctrine_persistence::{ManagerRegistry, ObjectManager};
+use php2rs_doctrine_orm::exception::from_dbal;
+use php2rs_doctrine_persistence::{ManagerRegistry, ObjectManager};
 use psr_log::{Context, LogLevel, LoggerInterface};
 use symfony_console::command::command::{Command, CommandHandler};
 use symfony_console::exception::{ConsoleError, Result};

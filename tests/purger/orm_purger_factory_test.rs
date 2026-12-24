@@ -2,8 +2,8 @@
 //!
 //! Upstream: doctrine/doctrine-fixtures-bundle tests/Purger/ORMPurgerFactoryTest.php
 
-use php2rust_doctrine_data_fixtures::purger::PurgeMode;
-use php2rust_doctrine_fixtures_bundle::purger::OrmPurgerFactory;
+use php2rs_doctrine_data_fixtures::purger::PurgeMode;
+use php2rs_doctrine_doctrinefixturesbundle::purger::OrmPurgerFactory;
 
 use crate::mocks::entity_manager;
 

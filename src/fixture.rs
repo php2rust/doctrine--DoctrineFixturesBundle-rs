@@ -5,7 +5,7 @@
 //!
 //! Upstream: doctrine/doctrine-fixtures-bundle src/Fixture.php src/FixtureGroupInterface.php src/ORMFixtureInterface.php
 
-use php2rust_doctrine_data_fixtures::{AbstractFixture, FixtureInterface};
+use php2rs_doctrine_data_fixtures::{AbstractFixture, FixtureInterface};
 
 /// `ORMFixtureInterface::class`.
 pub const ORM_FIXTURE_INTERFACE: &str = "Doctrine\\Bundle\\FixturesBundle\\ORMFixtureInterface";
