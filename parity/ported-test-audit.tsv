@@ -1,0 +1,17 @@
+upstream file	upstream test	rust test	audit status	notes
+tests/IntegrationTest.php	IntegrationTest::testExceptionIfDependentFixtureNotWired	tests/integration_test.rs::testExceptionIfDependentFixtureNotWired	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoader	tests/integration_test.rs::testFixturesLoader	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWhenFixtureHasDepdencenyThatIsNotYetLoaded	tests/integration_test.rs::testFixturesLoaderWhenFixtureHasDepdencenyThatIsNotYetLoaded	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWithGroupsOptionViaInterface	tests/integration_test.rs::testFixturesLoaderWithGroupsOptionViaInterface	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testFixturesLoaderWithGroupsOptionViaTag	tests/integration_test.rs::testFixturesLoaderWithGroupsOptionViaTag	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesByShortName	tests/integration_test.rs::testLoadFixturesByShortName	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesViaGroupWithDependenciesNotInGroup	tests/integration_test.rs::testLoadFixturesViaGroupWithDependenciesNotInGroup	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testLoadFixturesViaGroupWithFulfilledDependency	tests/integration_test.rs::testLoadFixturesViaGroupWithFulfilledDependency	reviewed	
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithCustomPurgerAndCustomEntityManager	tests/integration_test.rs::testRunCommandWithCustomPurgerAndCustomEntityManager	reviewed	the entity manager is a real one, on SQLite in memory; stricter: also checks the last argument
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithDefaultPurger	tests/integration_test.rs::testRunCommandWithDefaultPurger	reviewed	the entity manager is a real one, on SQLite in memory; stricter: also checks the last argument
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithDryRunOption	tests/integration_test.rs::testRunCommandWithDryRunOption	reviewed	the entity manager is a real one, on SQLite in memory; stricter: also checks the last argument
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithPurgeExclusions	tests/integration_test.rs::testRunCommandWithPurgeExclusions	reviewed	the entity manager is a real one, on SQLite in memory; stricter: also checks the last argument
+tests/IntegrationTest.php	IntegrationTest::testRunCommandWithPurgeMode	tests/integration_test.rs::testRunCommandWithPurgeMode	reviewed	the entity manager is a real one, on SQLite in memory
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateDefault	tests/purger/orm_purger_factory_test.rs::testCreateDefault	reviewed	
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateWithExclusions	tests/purger/orm_purger_factory_test.rs::testCreateWithExclusions	reviewed	
+tests/Purger/ORMPurgerFactoryTest.php	ORMPurgerFactoryTest::testCreateWithTruncate	tests/purger/orm_purger_factory_test.rs::testCreateWithTruncate	reviewed	
