@@ -4,7 +4,7 @@
 //!
 //! Upstream: doctrine/doctrine-fixtures-bundle config/services.php
 
-use php_value::php_array;
+use php2rs_compatibility_tools::value::php_array;
 use symfony_dependency_injection::Result;
 use symfony_dependency_injection::loader::configurator::{ContainerConfigurator, service};
 use symfony_dependency_injection::loader::{ConfigCallable, PhpFile};

@@ -10,9 +10,9 @@
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, Mutex, PoisonError};
 
-use php_value::Thrown;
-use php2rust_doctrine_data_fixtures::loader::add_fixture;
-use php2rust_doctrine_data_fixtures::{AbstractLoader, FixtureInterface, Loader};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_doctrine_data_fixtures::loader::add_fixture;
+use php2rs_doctrine_data_fixtures::{AbstractLoader, FixtureInterface, Loader};
 
 use crate::dependency_injection::compiler_pass::FixturesCompilerPass;
 use crate::fixture::{FixtureGroupInterface, OrmFixtureInterface};

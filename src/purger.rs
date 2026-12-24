@@ -9,8 +9,8 @@
 
 use std::sync::Arc;
 
-use php2rust_doctrine_data_fixtures::purger::{OrmPurger, OrmPurgerInterface, PurgeMode};
-use php2rust_doctrine_orm::entity_manager_interface::EntityManagerInterface;
+use php2rs_doctrine_data_fixtures::purger::{OrmPurger, OrmPurgerInterface, PurgeMode};
+use php2rs_doctrine_orm::entity_manager_interface::EntityManagerInterface;
 
 /// `PurgerFactory::class`.
 pub const PURGER_FACTORY: &str = "Doctrine\\Bundle\\FixturesBundle\\Purger\\PurgerFactory";

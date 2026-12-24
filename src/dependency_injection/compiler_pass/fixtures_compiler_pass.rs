@@ -2,7 +2,7 @@
 //!
 //! Upstream: doctrine/doctrine-fixtures-bundle src/DependencyInjection/CompilerPass/FixturesCompilerPass.php
 
-use php_value::{Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, php_array};
 use symfony_dependency_injection::compiler::CompilerPassInterface;
 use symfony_dependency_injection::{ContainerBuilder, Reference, Result};
 

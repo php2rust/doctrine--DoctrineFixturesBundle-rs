@@ -9,7 +9,7 @@ use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::{Arc, PoisonError};
 use std::{env, process};
 
-use php2rust_doctrine_fixtures_bundle::{DoctrineFixturesBundle, services};
+use php2rs_doctrine_doctrinefixturesbundle::{DoctrineFixturesBundle, services};
 use symfony_config::loader::LoaderInterface;
 use symfony_dependency_injection::class_metadata::{ClassMetadata, ClassRegistry};
 use symfony_dependency_injection::compiler::{CompilerPassInterface, Pass, PassType};

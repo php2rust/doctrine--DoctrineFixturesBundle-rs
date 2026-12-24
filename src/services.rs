@@ -16,8 +16,8 @@ use std::sync::{Arc, Mutex, PoisonError};
 
 use doctrine_bundle::services::ServiceObject;
 use doctrine_bundle::services::classes::declare_class;
-use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_doctrine_data_fixtures::loader::{FIXTURE_INTERFACE, SHARED_FIXTURE_INTERFACE};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Thrown, Value};
+use php2rs_doctrine_data_fixtures::loader::{FIXTURE_INTERFACE, SHARED_FIXTURE_INTERFACE};
 use symfony_console::application::SharedCommand;
 use symfony_dependency_injection::class_metadata::{ClassMetadata, ClassRegistry};
 use symfony_dependency_injection::{Error, ErrorKind, Result};

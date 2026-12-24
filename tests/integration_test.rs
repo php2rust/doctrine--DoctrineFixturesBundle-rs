@@ -4,14 +4,15 @@
 
 use std::sync::Arc;
 
-use php_value::{PhpArray, Value, php_array};
-use php2rust_doctrine_data_fixtures::FixtureInterface;
-use php2rust_doctrine_fixtures_bundle::command::LOAD_DATA_FIXTURES_DOCTRINE_COMMAND;
-use php2rust_doctrine_fixtures_bundle::dependency_injection::compiler_pass::{
+use php2rs_compatibility_tools::value as php_value;
+use php2rs_compatibility_tools::value::{PhpArray, Value, php_array};
+use php2rs_doctrine_data_fixtures::FixtureInterface;
+use php2rs_doctrine_doctrinefixturesbundle::command::LOAD_DATA_FIXTURES_DOCTRINE_COMMAND;
+use php2rs_doctrine_doctrinefixturesbundle::dependency_injection::compiler_pass::{
     FixturesCompilerPass, PurgerFactoryCompilerPass,
 };
-use php2rust_doctrine_fixtures_bundle::loader::SYMFONY_FIXTURES_LOADER;
-use php2rust_doctrine_fixtures_bundle::services::{fixtures_loader_of, purger_factory_value};
+use php2rs_doctrine_doctrinefixturesbundle::loader::SYMFONY_FIXTURES_LOADER;
+use php2rs_doctrine_doctrinefixturesbundle::services::{fixtures_loader_of, purger_factory_value};
 use symfony_console::application::SharedCommand;
 use symfony_console::tester::command_tester::{CommandTester, ExecuteOptions};
 use symfony_dependency_injection::{

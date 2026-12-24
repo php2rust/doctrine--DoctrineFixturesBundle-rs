@@ -7,19 +7,19 @@
 
 use std::sync::{Arc, Mutex};
 
-use php_value::{PhpArray, Thrown, Value};
-use php2rust_doctrine_data_fixtures::purger::{OrmPurgerInterface, PurgerInterface};
-use php2rust_doctrine_dbal::DriverManager;
-use php2rust_doctrine_fixtures_bundle::purger::PurgerFactory;
-use php2rust_doctrine_orm::configuration::Configuration;
-use php2rust_doctrine_orm::entity_manager::EntityManager;
-use php2rust_doctrine_orm::entity_manager_interface::{
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
+use php2rs_doctrine_data_fixtures::purger::{OrmPurgerInterface, PurgerInterface};
+use php2rs_doctrine_dbal::DriverManager;
+use php2rs_doctrine_doctrinefixturesbundle::purger::PurgerFactory;
+use php2rs_doctrine_orm::configuration::Configuration;
+use php2rs_doctrine_orm::entity_manager::EntityManager;
+use php2rs_doctrine_orm::entity_manager_interface::{
     BoxFuture, EntityManagerInterface, object_manager_of,
 };
-use php2rust_doctrine_orm::mapping::driver::AttributeDriver;
-use php2rust_doctrine_orm::mapping::driver::attribute_driver::Paths;
-use php2rust_doctrine_persistence::mapping::driver::{ClassLocator, ClassNames};
-use php2rust_doctrine_persistence::{
+use php2rs_doctrine_orm::mapping::driver::AttributeDriver;
+use php2rs_doctrine_orm::mapping::driver::attribute_driver::Paths;
+use php2rs_doctrine_persistence::mapping::driver::{ClassLocator, ClassNames};
+use php2rs_doctrine_persistence::{
     Connection, ConnectionRegistry, ManagerRegistry, Managers, ObjectManager, ObjectRepository,
 };
 

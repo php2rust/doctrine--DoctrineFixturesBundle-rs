@@ -9,14 +9,14 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_doctrine_data_fixtures::{DependentFixtureInterface, FixtureInterface};
-use php2rust_doctrine_fixtures_bundle::services::register_fixture;
-use php2rust_doctrine_fixtures_bundle::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_doctrine_data_fixtures::{DependentFixtureInterface, FixtureInterface};
+use php2rs_doctrine_doctrinefixturesbundle::services::register_fixture;
+use php2rs_doctrine_doctrinefixturesbundle::{
     FIXTURE_GROUP_INTERFACE, FixtureGroupInterface, ORM_FIXTURE_INTERFACE, OrmFixtureInterface,
 };
-use php2rust_doctrine_orm::entity_manager_interface::BoxFuture;
-use php2rust_doctrine_persistence::ObjectManager;
+use php2rs_doctrine_orm::entity_manager_interface::BoxFuture;
+use php2rs_doctrine_persistence::ObjectManager;
 use symfony_dependency_injection::class_metadata::{
     ClassMetadata, ClassRegistry, MethodMetadata, ParameterMetadata,
 };

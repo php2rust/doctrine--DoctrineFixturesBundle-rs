@@ -1,0 +1,13 @@
+[package]
+name = "php2rust-doctrine-fixtures-bundle"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "The old name of php2rs-doctrine-doctrinefixturesbundle; use that crate instead"
+
+[dependencies]
+php2rs-doctrine-doctrinefixturesbundle = { path = "..", default-features = false }
+
+[lints]
+workspace = true
