@@ -63,7 +63,6 @@ To execute only fixtures that live in a certain group, use:
 You can also load the fixtures as a <comment>--dry-run</comment>:
 
   <info>php %command.full_name% --dry-run</info>
-
 ";
 
 /// The purger factories by the alias of their tag.

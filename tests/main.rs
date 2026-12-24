@@ -12,6 +12,7 @@ mod fixtures;
 mod integration_test;
 mod integration_test_kernel;
 mod mocks;
+mod vectors;
 mod purger {
     mod orm_purger_factory_test;
 }

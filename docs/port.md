@@ -23,18 +23,13 @@ services::register_fixture(&mut registry, metadata, |_| Ok(Arc::new(AppFixtures)
 | `doctrine:fixtures:load` | `src/Command/LoadDataFixturesDoctrineCommand.php` | IntegrationTest, 5 tests |
 | `PurgerFactory`, `ORMPurgerFactory` | `src/Purger/` | ORMPurgerFactoryTest 3 of 3 |
 
-Differences:
+Vectors: `scripts/record.sh` runs `oracle/recorders/doctrine_fixtures_bundle.php`
+on PHP 8.4.27 and writes `tests/data/doctrine_fixtures_bundle.json`: the
+loader with 326 lists of fixtures and 9 lists of groups, 21 runs of the
+command with their output, the configuration of the command, and the two
+compiler passes (`tests/vectors.rs`).
 
-- A class has no code in the container by its name. `build()` gives the
-  bundle's classes their Rust constructors; `services::register_fixture()`
-  declares a fixture of the application.
-- PHP asks a fixture `instanceof FixtureGroupInterface`; here it answers
-  with `as_group()`. `getGroups()` is static in PHP and a method here.
-- `PurgerFactory::createForEntityManager()` returns an
-  `ORMPurgerInterface`, because the executor of the command takes no other
-  purger. In PHP the return type is `PurgerInterface`, and another purger
-  causes a `TypeError` in the executor.
-- The command writes a message of the executor just before the fixture or
-  the purger starts, as PHP does. The fixtures and the purger get a wrapper
-  for this (`Announced`), so an executor sees the class name of the fixture,
-  not its Rust type.
+## Differences
+
+The differences from PHP, with their reasons and tests, are in
+[differences.md](differences.md).
