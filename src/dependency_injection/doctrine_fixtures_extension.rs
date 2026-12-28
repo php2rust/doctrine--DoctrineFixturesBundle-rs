@@ -37,7 +37,7 @@ impl ExtensionInterface for DoctrineFixturesExtension {
     }
 
     /// `load($configs, $container)`.
-    fn load(&self, _configs: &[PhpArray], container: &mut ContainerBuilder) -> Result<()> {
+    fn load(&self, _configs: &[Value], container: &mut ContainerBuilder) -> Result<()> {
         with_shared(container, |shared| {
             let dir = format!("vendor://{CONFIG_DIR}");
             let loader = PhpFileLoader::new(
